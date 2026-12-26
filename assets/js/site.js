@@ -130,35 +130,6 @@
     });
   }
 
-  /* --- Enquiry form → mail client (no server on a static site) ---------- */
-  doc.querySelectorAll("[data-enquiry-form]").forEach((form) => {
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const lines = [];
-      const subject = data.get("piece")
-        ? "Enquiry — " + data.get("piece")
-        : "Enquiry — Nordhaus";
-      data.forEach((value, key) => {
-        if (key === "subject" || key === "piece") return;
-        if (String(value).trim()) lines.push(key + ": " + value);
-      });
-      const body = encodeURIComponent(lines.join("\n"));
-      window.location.href =
-        "mailto:" +
-        (form.dataset.enquiryForm || "studio@nordhaus.dk") +
-        "?subject=" +
-        encodeURIComponent(subject) +
-        "&body=" +
-        body;
-      const note = form.querySelector("[data-form-note]");
-      if (note) {
-        note.textContent =
-          "Your mail client should be opening. If nothing happens, write to studio@nordhaus.dk.";
-      }
-    });
-  });
-
   /* --- Print spec sheet ------------------------------------------------- */
   doc.querySelectorAll("[data-print]").forEach((btn) => {
     btn.addEventListener("click", () => window.print());

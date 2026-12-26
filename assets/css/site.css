@@ -1183,10 +1183,19 @@ button { font: inherit; color: inherit; }
   .split--wide-left,
   .split--wide-right { grid-template-columns: 1fr; }
   .page-head__row { flex-direction: column; align-items: flex-start; }
-  .entry { grid-template-columns: minmax(0, 1fr) 24px; gap: 10px 16px; }
-  .entry__cat { grid-column: 1; }
-  .entry__date { grid-column: 1; text-align: left; }
-  .entry__arrow { grid-row: 2 / 4; grid-column: 2; align-self: center; }
+  .entry {
+    grid-template-columns: minmax(0, 1fr) 24px;
+    grid-template-areas:
+      "cat    arrow"
+      "title  arrow"
+      "date   arrow";
+    align-items: start;
+    gap: 8px 16px;
+  }
+  .entry > span:nth-child(1) { grid-area: cat; }
+  .entry > span:nth-child(2) { grid-area: title; min-width: 0; }
+  .entry > span:nth-child(3) { grid-area: date; text-align: left; }
+  .entry__arrow { grid-area: arrow; align-self: center; }
   .footer__top { grid-template-columns: 1fr 1fr; }
   .footer__brand { grid-column: 1 / -1; }
   .article__head h1 { font-size: clamp(2rem, 8vw, 3rem); }

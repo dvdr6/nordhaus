@@ -141,7 +141,7 @@ The Øresund lounge chair, `piece-oresund.html`, section `#drawing`:
 
 **State cues:** finish swatches (natural oil / white oil / smoked) are real
 buttons with `aria-pressed` and a finite-state label above them; they change the
-label and the enquiry form value, not the photograph. No fake 3D.
+label above them, not the photograph. No fake 3D.
 
 **Phone crop:** drawings inside `.figure__scroll` keep a **560 px minimum width**
 and scroll horizontally rather than shrinking. Labels never go below 11 px.
@@ -176,7 +176,7 @@ number.
 | Journal row | 130 / 1fr / 150 / 28 px columns; hover: 4.5 % brown wash + 10 px indent |
 | Figure plate | 1 px `--line-strong`, paper or night ground, `padding: clamp(10px, 1.6vw, 26px)`, mono caption row beneath, split left/right |
 | Annotation row | 26 px index + text, 1 px rules, used beside photographs |
-| Forms | transparent fields, bottom rule only, mono uppercase labels, focus turns the rule `--brand` |
+| Contact | none. No addresses, emails, phone numbers, opening hours or forms appear on the site. |
 
 ## 8. Motion
 
@@ -213,6 +213,7 @@ number.
 - Focus is visible everywhere; the chamfered button uses an inset ring because
   `clip-path` would crop an outer outline.
 - Nothing is hidden behind hover alone: dimensions and specs are in the DOM.
+- No contact details are published; there is nothing to harvest and nothing to answer that the workshop cannot.
 
 ## 11. Checklist before shipping a change
 
@@ -231,7 +232,7 @@ number.
 | Thing | File |
 | --- | --- |
 | Tokens, all components, responsive rules, print | `assets/css/site.css` (sections 1–21) |
-| Behaviour (nav, filters, swatches, mailto forms) | `assets/js/site.js` |
+| Behaviour (nav, filters, swatches, print) | `assets/js/site.js` |
 | Header, footer, nav sheet, page shell | the top and bottom of each `*.html` file |
 | Technical drawings (elevation, plan, joint, cutting plan) | inline `<svg class="drawing">` in `piece-oresund.html`, `index.html`, `materials.html`, `journal-one-tree.html` |
 | Copy and page structure | the `*.html` files |
