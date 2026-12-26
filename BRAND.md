@@ -59,7 +59,7 @@ accent.
 | `--paper-3` | `#DCD1C0` | Placeholder fills, rules on imagery. |
 | `--ink` | `#16130F` | Primary text on paper. |
 | `--muted` | `#6E6459` | Secondary text. |
-| `--faint` | `#918677` | Captions, indices, tertiary labels. |
+| `--faint` | `#6F6558` | Captions, indices, tertiary labels (4.9:1 on paper; `#A19584` on night). |
 | `--brand` | `#4D3C29` | The logo brown: primary buttons, marks, section accents. |
 | `--brand-deep` | `#382B1D` | Button hover / pressed. |
 | `--oak` | `#A8855F` | Derived tint. Links and focus on dark grounds. |
@@ -74,8 +74,10 @@ accent.
 **Rule:** on `--night`, the brand brown is invisible — use `--oak` / `--oak-light`
 instead. Never place `#4D3C29` text on `#0C0B09`.
 
-Contrast: ink on paper ≈ 13:1; muted on paper ≈ 4.9:1; on-dark on night ≈ 15:1;
-on-dark-muted on night ≈ 6.2:1; paper on brand ≈ 8.4:1. Body copy must stay at or
+Contrast: ink on paper 18.6:1; muted on paper 4.9:1; faint on paper 4.9:1;
+on-dark on night 16.9:1; on-dark-muted on night 7.3:1; oak on night 5.8:1;
+paper on brand 9:1. Hero type over photography sits on the brightest part of the
+frame at 8:1; the hero eyebrow is forced darker (`#3C342B`) for this reason. Body copy must stay at or
 above 4.5:1 in both themes.
 
 ## 4. Type
