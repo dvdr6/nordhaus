@@ -1183,19 +1183,28 @@ button { font: inherit; color: inherit; }
   .split--wide-left,
   .split--wide-right { grid-template-columns: 1fr; }
   .page-head__row { flex-direction: column; align-items: flex-start; }
+  /* Journal list: one column, stacked. Flex so no grid placement can collapse
+     the title into the arrow's 24px track. */
   .entry {
-    grid-template-columns: minmax(0, 1fr) 24px;
-    grid-template-areas:
-      "cat    arrow"
-      "title  arrow"
-      "date   arrow";
-    align-items: start;
-    gap: 8px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    position: relative;
+    padding-right: 34px;
+    padding-block: 20px;
   }
-  .entry > span:nth-child(1) { grid-area: cat; }
-  .entry > span:nth-child(2) { grid-area: title; min-width: 0; }
-  .entry > span:nth-child(3) { grid-area: date; text-align: left; }
-  .entry__arrow { grid-area: arrow; align-self: center; }
+  .entry > span { min-width: 0; max-width: 100%; }
+  .entry__cat { order: 0; }
+  .entry__title { display: block; }
+  .entry__excerpt { max-width: none; }
+  .entry__date { order: 2; text-align: left; padding-top: 4px; }
+  .entry__arrow {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
   .footer__top { grid-template-columns: 1fr 1fr; }
   .footer__brand { grid-column: 1 / -1; }
   .article__head h1 { font-size: clamp(2rem, 8vw, 3rem); }
