@@ -18,14 +18,13 @@ progressive-enhancement JS file. **No build step is required to view or deploy i
 
 | Page | What it does |
 | --- | --- |
-| [`index.html`](index.html) | The house: hero, workshop, collection preview, the cutting-plan method band, materials, journal, visit |
+| [`index.html`](index.html) | The house: hero, workshop, collection preview, the cutting-plan method band, materials, journal, repair register |
 | [`collection.html`](collection.html) | All six pieces, filterable by type, each with an expandable specification |
 | [`piece-oresund.html`](piece-oresund.html) | The Øresund lounge chair: gallery, live finish swatches, measured elevation and plan, joint section, specification, print-to-PDF spec sheet |
 | [`studio.html`](studio.html) | Workshop, four rules, the people, a short history |
 | [`materials.html`](materials.html) | Oak, wool, paper cord, bronze; the joint; the cutting list; care, repair and the repair register |
 | [`journal.html`](journal.html) | Notes from the bench |
 | [`journal-one-tree.html`](journal-one-tree.html) | Long-read: “One tree, seven parts” |
-| [`contact.html`](contact.html) | Studio and workshop addresses, visits, enquiry form (opens your mail client) |
 | [`brand.html`](brand.html) | The brand standard drawn live: colour, type, drawing language, components, voice |
 | [`404.html`](404.html) | Off the cutting plan |
 
@@ -89,7 +88,7 @@ index.html … 404.html          the pages (generated output, committed)
 assets/
   css/site.css                 the whole design system, one file
   css/fonts.css                @font-face rules for the two typefaces
-  js/site.js                   header, mobile sheet, filters, swatches, mailto forms
+  js/site.js                   header, mobile sheet, filters, finish swatches, print
   img/                         photography used on the site
   fonts/                       self-hosted Familjen Grotesk + IBM Plex Mono (woff2)
   logos/                       trimmed web versions of the supplied marks + favicon
@@ -124,8 +123,10 @@ imagery for a product range that does not exist yet** — not photographs of rea
 Nordhaus products. Replace the images in `assets/img/` and the copy in the HTML
 files before using this commercially.
 
-The enquiry forms are static: they open the visitor's mail client
-(`mailto:`), and nothing is stored or tracked.
+The site deliberately carries **no contact details**: no street addresses,
+email addresses, phone numbers or opening hours, and no forms that would collect
+them. It is a catalogue, not a shop, and nothing is stored or tracked. Add your
+own contact block when the brand has real details to publish.
 
 ## Deploy
 
