@@ -195,7 +195,7 @@ number.
   jug, a book, a stack of paper.
 - Photographs always carry a mono caption (object, place, time) in a paper or
   night plate at the bottom-left.
-- Drawings are SVG, authored by hand in `tools/layout.py`, using `currentColor`
+- Drawings are inline SVG, authored by hand in the pages, using `currentColor`
   and the same part fills on light and dark grounds.
 - **Current status:** all photography in `assets/img/` is AI-generated stand-in
   imagery. Replace with real product photography before commercial use.
@@ -224,7 +224,7 @@ number.
 - [ ] Reduced motion stills read correctly.
 - [ ] Brand brown never sits on night; contrast checked in both themes.
 - [ ] New bitmap images compressed (≤ 200 kB) and given width/height.
-- [ ] `python3 tools/build.py` run if shared chrome or content changed.
+- [ ] Header, footer and drawings kept in sync across the ten pages.
 
 ## 12. Where things live
 
@@ -232,9 +232,9 @@ number.
 | --- | --- |
 | Tokens, all components, responsive rules, print | `assets/css/site.css` (sections 1–21) |
 | Behaviour (nav, filters, swatches, mailto forms) | `assets/js/site.js` |
-| Header, footer, nav sheet, page shell | `tools/layout.py` (`head`, `header`, `footer`, `page`) |
-| Technical drawings (elevation, plan, joint, cutting plan) | `tools/layout.py` (`chair_elevation`, `chair_plan`, `joint_section`, `cutting_plan`) |
-| Copy and page structure | `tools/build.py` |
+| Header, footer, nav sheet, page shell | the top and bottom of each `*.html` file |
+| Technical drawings (elevation, plan, joint, cutting plan) | inline `<svg class="drawing">` in `piece-oresund.html`, `index.html`, `materials.html`, `journal-one-tree.html` |
+| Copy and page structure | the `*.html` files |
 | Logo assets | `assets/brand/` (originals), `assets/logos/` (trimmed web versions) |
 | Photography | `assets/img/` |
 | Webfonts | `assets/fonts/` + `assets/css/fonts.css` |
@@ -248,11 +248,10 @@ The system is derived from the **supplied logo files**: the brown
 produced the hairline rules, the corner registration ticks, the chamfer and the
 dimensioned-drawing language.
 
-**What I could not do here:** this environment has no access to live websites
-(outbound network is limited to package registries and GitHub), so no reference
-crops were extracted and no DesignTaste gallery was queried. The typographic and
-layout decisions therefore come from the logo, the subject (Scandinavian
-furniture workshops, technical drawing) and general craft, not from measured
-reference sites. If a reference site is supplied later, run the extractor on it
+**What is not in here:** no reference crops were measured for this system. The
+typographic and layout decisions come from the logo, the subject (Scandinavian
+furniture workshops, technical drawing) and general craft. If a reference site is
+supplied later, record its fonts, scale and colour by role before changing
+anything, and compare the result at equal width, desktop and phone. If a reference site is supplied later, run the extractor on it
 and record fonts, scale and colour by role before changing the system — and
 compare the result at equal width, desktop and phone, before accepting it.

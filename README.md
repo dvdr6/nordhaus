@@ -88,25 +88,19 @@ Where each one is used:
 index.html … 404.html          the pages (generated output, committed)
 assets/
   css/site.css                 the whole design system, one file
+  css/fonts.css                @font-face rules for the two typefaces
   js/site.js                   header, mobile sheet, filters, swatches, mailto forms
   img/                         photography used on the site
   fonts/                       self-hosted Familjen Grotesk + IBM Plex Mono (woff2)
   logos/                       trimmed web versions of the supplied marks + favicon
   brand/                       the four supplied PNGs, untouched
-tools/
-  build.py                     writes the HTML pages from content + partials
-  layout.py                    shared header/footer + the hand-drawn SVG figures
 BRAND.md                       the design standard
-AGENTS.md                      one instruction for agents working in this repo
+robots.txt, sitemap.xml        crawl + index files
 ```
 
-All pages share the chrome and the SVG technical drawings through
-`tools/build.py`. The committed HTML is the site; the generator is optional
-housekeeping:
-
-```bash
-python3 tools/build.py        # rewrite all pages
-```
+The pages are hand-maintained static HTML — the header, footer and technical
+drawings are repeated in each file. There is nothing to compile, bundle or
+install: edit the HTML and CSS directly and reload.
 
 ## Design notes
 
@@ -125,10 +119,10 @@ python3 tools/build.py        # rewrite all pages
 ## Content status
 
 The brand, the people, the addresses, the prices and the copy are **written
-placeholder content for this demo**. The photography is **AI-generated imagery
-standing in for real product photographs** — no claim is made that these are
-photographs of existing Nordhaus products. Replace the images in
-`assets/img/` and the copy in `tools/build.py` before publishing commercially.
+placeholder content for a fictional workshop**. The photography is **stand-in
+imagery for a product range that does not exist yet** — not photographs of real
+Nordhaus products. Replace the images in `assets/img/` and the copy in the HTML
+files before using this commercially.
 
 The enquiry forms are static: they open the visitor's mail client
 (`mailto:`), and nothing is stored or tracked.
@@ -145,4 +139,4 @@ Any static host works. GitHub Pages:
 
 Site code: MIT. Logo files: © Nordhaus (supplied by the project owner).
 Fonts: Familjen Grotesk (Swedish Type Foundry) and IBM Plex Mono (IBM), both
-SIL OFL 1.1, self-hosted. Photography: AI-generated stand-ins, free to replace.
+SIL OFL 1.1, self-hosted. Photography: stand-in imagery, free to replace.
