@@ -129,11 +129,17 @@ The enquiry forms are static: they open the visitor's mail client
 
 ## Deploy
 
-Any static host works. GitHub Pages:
+The site is served from the repository root, so any static host works. On
+GitHub Pages the only setting needed is:
 
-1. Settings → Pages → Source: *Deploy from a branch*
-2. Branch `main`, folder `/ (root)`
-3. `index.html` is the entry point; `404.html` is picked up automatically
+1. **Settings → Pages → Build and deployment**
+2. Source: *Deploy from a branch*
+3. Branch `main`, folder `/ (root)` — then Save
+
+The site appears at **https://dvdr6.github.io/nordhaus/** within a minute or
+two. All links are relative, so it also works from a subfolder or a custom
+domain. `index.html` is the entry point and `404.html` is picked up
+automatically.
 
 ## License
 
