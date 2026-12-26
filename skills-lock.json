@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "design-taste": {
+      "commit": "8938908d9c365a6ed0301319986b61dc117fab0b",
+      "computedHash": "3ec2b3c267e7bbcd41269fbe4e4c3a1856a9867c16fb1c2c8019916f5f41357a",
+      "skillPath": "skills/design-taste/SKILL.md",
+      "source": "ethanplusai/designtaste",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
